@@ -1,0 +1,98 @@
+/* Font Poppins disimpan lokal */
+@font-face {
+  font-family: Poppins;
+  src: url("resources/poppins-500.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url("resources/poppins-600.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding: 43px 32px;
+  font-family: Poppins, system-ui, sans-serif;
+  color: #000;
+  background: #fff;
+}
+
+/* ===== Desktop (1280px) ===== */
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 41px;
+  text-align: center;
+}
+
+h1,
+h2 {
+  letter-spacing: -0.009em;
+}
+
+h1 {
+  max-width: 600px;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 54px;
+}
+
+.article-list {
+  display: flex;
+  flex-direction: column;
+  gap: 52px;
+  max-width: 736px;
+  margin: 42px auto 0;
+}
+
+.article {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.article img {
+  flex-shrink: 0;
+  border-radius: 12px;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 30px;
+}
+
+time {
+  display: block;
+  margin-top: 16px;
+  color: #4d5562;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+/* ===== Tablet (1024px): judul boleh lebih lebar ===== */
+@media (max-width: 1024px) {
+  h1 {
+    max-width: 736px;
+  }
+}
+
+/* ===== Mobile (640px ke bawah): gambar di atas, teks di bawah ===== */
+@media (max-width: 640px) {
+  .article {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+}
